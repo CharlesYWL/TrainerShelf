@@ -1,0 +1,11 @@
+*.exe
+*.pdb
+*.zip
+*.rar
+*.part
+*.tmp
+library*.xml
+Downloads/
+bin/
+obj/
+.vs/
